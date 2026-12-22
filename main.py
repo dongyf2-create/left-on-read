@@ -13,6 +13,9 @@ EXCUSE = (
     "at 2% while I was still deciding between 'haha' and 'hahaha'."
 )
 
+# The entry must be exactly one sentence on one line.
+assert EXCUSE.count(".") == 1 and "\n" not in EXCUSE
+
 OUT_PATH = os.path.join("/output", "entry.txt")
 
 
